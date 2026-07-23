@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ChurnGuard — Customer Churn Prediction
 
 Predicting which telecom customers are at risk of cancelling their subscription, from raw, messy multi-source data to a deployable prediction tool.
@@ -112,3 +113,6 @@ Python · pandas · scikit-learn · matplotlib · seaborn · Streamlit
 - Try gradient boosting (XGBoost / LightGBM) as a third comparison model
 - SHAP values for per-customer explanation ("why is this customer flagged?")
 - A `FastAPI` endpoint instead of/alongside the Streamlit app, for integration into a CRM
+=======
+# churn-prediction
+>>>>>>> cce4010bc0c349f83e2e845e051fa4537e322ed5
